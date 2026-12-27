@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+*.env
+!.env.example
+*client_secret*.json
+*token*.json
+*.key
+*.pem
+# spotipy keeps the Spotify login here
+.cache*
+
+# What the scripts write: your e-mails, transcripts and summaries
+.email_cache.json
+*summaries*.json
+promotional_senders*.json
+*_cache.json
+.webshare_host_cache.json
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
