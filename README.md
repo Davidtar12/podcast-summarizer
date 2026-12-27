@@ -59,7 +59,7 @@ python summarize_outlook.py --days 2
 
 ## What was tested
 
-On Windows with Python 3.12, each script from start to end, with fake accounts, made-up e-mails, a podcast feed and a video served from the same computer, and fake answers from Cohere. yt-dlp, ffmpeg and Whisper were the real ones, with Whisper on the processor.
+On Windows with Python 3.10 and 3.12, each script from start to end, with fake accounts, made-up e-mails, a podcast feed and a video served from the same computer, and fake answers from Cohere. yt-dlp, ffmpeg and Whisper were the real ones, with Whisper on the processor.
 
 Not tested: real Spotify, Google, Microsoft and Cohere accounts, a GPU, macOS and Linux.
 
